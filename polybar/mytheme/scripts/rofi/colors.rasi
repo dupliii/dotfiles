@@ -1,0 +1,10 @@
+/* colors */
+
+* {
+  al:   #00000000;
+  bg:   #2E3440; 
+  bg1:  #ECEFF4;
+  bg2:  #8FBCBB;
+  bg3:  #88C0D0;
+  fg:   #D8DEE9;
+}
