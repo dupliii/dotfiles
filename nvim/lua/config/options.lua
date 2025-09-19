@@ -7,4 +7,3 @@ opt.cursorline = true
 vim.cmd [[ syntax enable ]]
 
 opt.shiftwidth = 4
-
